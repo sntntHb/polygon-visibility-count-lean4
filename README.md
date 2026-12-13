@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
+[![unsolved-science PR #4955](https://img.shields.io/badge/unsolved--science-PR%20%234955-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4955)
 
 A complete, standalone Lean 4 (`v4.36.0`, `Init`-only) resolution of the **Counting Visibility Graphs** open problem from Subir Kumar Ghosh and Partha P. Goswami, *Unsolved problems in visibility graphs of points, segments, and polygons*, *ACM Computing Surveys* **46**(2), 2013, Article 22 (`arXiv:1012.5187`, Section 4.7):
 
