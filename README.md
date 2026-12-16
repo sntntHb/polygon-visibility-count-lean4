@@ -1,5 +1,7 @@
 # Super-Exponential Lower Bound on Non-Isomorphic Visibility Graphs of Simple Polygons
 
+[![Verify Lean 4](https://github.com/sntntHb/polygon-visibility-count-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/polygon-visibility-count-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264782.svg)](https://doi.org/10.5281/zenodo.25264782)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
 [![unsolved-science PR #4955](https://img.shields.io/badge/unsolved--science-PR%20%234955-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4955)
