@@ -1,0 +1,23 @@
+{
+  "title": "Super-Exponential Lower Bound on Non-Isomorphic Visibility Graphs of Simple Polygons",
+  "description": "A complete, standalone Lean 4 (v4.36.0, Init-only) resolution of the Counting Visibility Graphs open problem from Subir Kumar Ghosh and Partha P. Goswami, Unsolved problems in visibility graphs of points, segments, and polygons, ACM Computing Surveys 46(2), 2013, Article 22 (arXiv:1012.5187, Section 4.7):",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1012.5187",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
